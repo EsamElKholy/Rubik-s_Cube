@@ -15,6 +15,6 @@ public class CharacterController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {       
-        rigidbody.velocity = (Vector3.right * speed * Input.GetAxis("Horizontal") * Time.deltaTime);
+        rigidbody.linearVelocity = (Vector3.right * speed * Input.GetAxis("Horizontal") * Time.deltaTime);
     }
 }
